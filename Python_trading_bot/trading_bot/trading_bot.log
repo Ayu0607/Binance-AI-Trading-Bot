@@ -1,0 +1,36 @@
+2025-12-30 13:39:10,127 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-30 13:39:10,349 - bot - ERROR - API connection failed: API-key format invalid.
+2025-12-30 13:39:10,349 - bot - ERROR - Failed to initialize bot: APIError(code=-2014): API-key format invalid.
+2025-12-31 12:01:30,029 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 12:01:30,619 - bot - ERROR - API connection failed: Invalid API-key, IP, or permissions for action.
+2025-12-31 12:01:30,619 - bot - ERROR - Failed to initialize bot: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-31 12:04:56,498 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 12:04:56,754 - bot - ERROR - API connection failed: Invalid API-key, IP, or permissions for action.
+2025-12-31 12:04:56,760 - bot - ERROR - Failed to initialize bot: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-31 12:07:12,857 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 12:07:13,212 - bot - ERROR - API connection failed: Invalid API-key, IP, or permissions for action.
+2025-12-31 12:07:13,212 - bot - ERROR - Failed to initialize bot: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-31 13:22:42,761 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 13:22:43,286 - bot - ERROR - API connection failed: Invalid API-key, IP, or permissions for action.
+2025-12-31 13:22:43,287 - bot - ERROR - Failed to initialize bot: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-31 13:40:15,671 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 13:40:17,679 - bot - ERROR - API connection failed: Path /fapi/v1/account, Method GET is invalid
+2025-12-31 13:40:17,679 - bot - ERROR - Failed to initialize bot: APIError(code=-5000): Path /fapi/v1/account, Method GET is invalid
+2025-12-31 13:42:54,526 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 13:42:56,067 - bot - ERROR - API connection failed: Path /fapi/v1/account, Method GET is invalid
+2025-12-31 13:42:56,067 - bot - ERROR - Failed to initialize bot: APIError(code=-5000): Path /fapi/v1/account, Method GET is invalid
+2025-12-31 13:47:04,020 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 13:47:05,395 - bot - ERROR - API connection failed: Invalid API-key, IP, or permissions for action
+2025-12-31 13:47:05,395 - bot - ERROR - Failed to initialize bot: (401, -2015, 'Invalid API-key, IP, or permissions for action', {'Content-Type': 'application/json', 'Content-Length': '69', 'Connection': 'keep-alive', 'Date': 'Wed, 31 Dec 2025 08:17:07 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'Bengine', 'x-mbx-used-weight-1m': '5', 'x-response-time': '2ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 98146042347bbf1ec242c7292cb2550a.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'PNQ50-P2', 'X-Amz-Cf-Id': '36T61-DBPeo4J8H3T66YSKgEumDssBc4CRZSQ4Y30tix9uGzrs7ZOQ=='})
+2025-12-31 13:51:32,572 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 13:51:34,290 - bot - INFO - Connection verified | Total Balance: 5000.00000000
+2025-12-31 13:53:02,150 - bot - ERROR - Failed to get open orders: Invalid symbol.
+2025-12-31 13:53:10,129 - bot - INFO - Retrieved account balance
+2025-12-31 13:53:44,029 - bot - ERROR - Failed to get open orders: Invalid symbol.
+2025-12-31 14:14:37,493 - bot - INFO - Bot initialized | Testnet: True | Base URL: https://testnet.binancefuture.com
+2025-12-31 14:14:38,785 - bot - INFO - Connection verified | Total Balance: 5000.00000000
+2025-12-31 14:14:46,666 - bot - INFO - Retrieved account balance
+2025-12-31 14:15:41,995 - bot - INFO - Input validation passed | Symbol: BTCUSDT | Side: BUY | Qty: 0.01
+2025-12-31 14:15:41,995 - bot - INFO - Placing market order | Symbol: BTCUSDT | Side: BUY | Qty: 0.01
+2025-12-31 14:15:42,778 - bot - INFO - Market order executed | Order ID: 11282758487 | Status: NEW
+2025-12-31 14:17:07,671 - bot - INFO - Retrieved order status | Order ID: 11282758487 | Status: FILLED
